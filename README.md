@@ -34,7 +34,7 @@ Inspirado en los minijuegos de batalla de las ediciones de consola. Permite crea
 
 `Java` `Fabric`
 
-*Proyecto de fan sin fines comerciales, no afiliado a Mojang ni a Microsoft. Los mapas, texturas y música originales pertenecen a sus dueños.*
+*Proyecto de fan, no afiliado a Mojang ni a Microsoft.*
 
 ## Tecnologías
 
