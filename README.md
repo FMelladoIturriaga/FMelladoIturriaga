@@ -4,7 +4,7 @@
 
 Tercer año aprobado en el Instituto Profesional Santo Tomás.
 
-## Proyectos
+## Proyectos profesionales
 
 ### Impresiones Cóndor 3D
 **Entregado al cliente** · Aplicación de escritorio para Windows
@@ -19,6 +19,8 @@ Hecha a medida para un negocio de impresión 3D que vende por Mercado Libre. Cal
 Sitio a medida para una empresa de arquitectura, con catálogo de casas y cápsulas modulares, y solicitudes de clientes. Incluye «Diseña tu casa», una herramienta que genera un boceto de plano según las necesidades del usuario, y un panel para que el cliente administre contenidos y solicitudes sin tocar código. Desarrollado en equipo, con revisión por pull requests y pruebas automatizadas. Me encargué de gran parte del proyecto, desde la base de datos y la seguridad hasta el panel de administración y la lógica que genera los planos.
 
 `Laravel 13` `PHP 8.4` `Livewire` `Filament` `MySQL` `Pest`
+
+## Proyectos personales
 
 ### SCP Uncontained
 **En desarrollo** · Videojuego narrativo del universo SCP
