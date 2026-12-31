@@ -9,14 +9,14 @@ Tercer año aprobado en el Instituto Profesional Santo Tomás.
 ### Impresiones Cóndor 3D
 **Entregado al cliente** · Aplicación de escritorio para Windows
 
-Hecha a medida para un negocio de impresión 3D que vende por Mercado Libre. Calcula el costo real de cada producto (filamento, luz, desgaste de la impresora, insumos y comisiones), sugiere el precio de venta y controla inventario, compras, impresiones y ventas en un solo lugar. La desarrollamos entre dos personas.
+Hecha a medida para un negocio de impresión 3D que vende por Mercado Libre. Calcula el costo real de cada producto (filamento, luz, desgaste de la impresora, insumos y comisiones), sugiere el precio de venta y controla inventario, compras, impresiones y ventas en un solo lugar. Desarrollada en equipo. Me encargué de gran parte del proyecto, desde la base de datos y el cálculo de precios hasta el inventario y la importación del catálogo.
 
 `C#` `.NET 10` `WPF` `Entity Framework Core` `SQLite`
 
 ### RFTM Group
 **En etapa final** · Sitio web de arquitectura y casas modulares
 
-Sitio a medida para una empresa de arquitectura, con catálogo de casas y cápsulas modulares, y solicitudes de clientes. Incluye «Diseña tu casa», una herramienta que genera un boceto de plano según las necesidades del usuario, y un panel para que el cliente administre contenidos y solicitudes sin tocar código. Lo desarrollamos entre dos personas, con revisión por pull requests y pruebas automatizadas.
+Sitio a medida para una empresa de arquitectura, con catálogo de casas y cápsulas modulares, y solicitudes de clientes. Incluye «Diseña tu casa», una herramienta que genera un boceto de plano según las necesidades del usuario, y un panel para que el cliente administre contenidos y solicitudes sin tocar código. Desarrollado en equipo, con revisión por pull requests y pruebas automatizadas. Me encargué de gran parte del proyecto, desde la base de datos y la seguridad hasta el panel de administración y la lógica que genera los planos.
 
 `Laravel 13` `PHP 8.4` `Livewire` `Filament` `MySQL` `Pest`
 
@@ -34,7 +34,7 @@ Inspirado en los minijuegos de batalla de las ediciones de consola. Permite crea
 
 `Java` `Fabric`
 
-*Proyecto de fan, no afiliado a Mojang ni a Microsoft.*
+*Proyecto de hobby, no afiliado a Mojang ni a Microsoft.*
 
 ## Tecnologías
 
